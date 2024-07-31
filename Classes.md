@@ -1,6 +1,6 @@
 Classes are Great at Holding Information of a Product or Item 
 
-since it can Easily Share it Between Scripts
+since it can be Easily Share Between Scripts
 
 
 
